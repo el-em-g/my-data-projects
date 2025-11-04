@@ -2,6 +2,22 @@
 
 A Python data science project template for exploratory data analysis and machine learning experiments.
 
+## Current Project: World Happiness Report (2015-2024)
+
+This project analyzes the [World Happiness Report dataset](https://www.kaggle.com/datasets/yadiraespinoza/world-happiness-2015-2024) from Kaggle, exploring factors that contribute to happiness across different countries over time.
+
+**Key Areas of Analysis:**
+- Happiness trends from 2015 to 2024
+- Factors influencing happiness (GDP, social support, life expectancy, freedom, etc.)
+- Regional comparisons
+- Correlation analysis between economic and social factors
+- Top and bottom performing countries
+
+**To get started with this dataset:**
+1. Follow the Kaggle setup instructions in `KAGGLE_SETUP.md`
+2. Run `python scripts/download_data.py` to download the dataset
+3. Open `notebooks/02_world_happiness_analysis.ipynb` to begin analysis
+
 ## Project Structure
 
 ```
@@ -11,11 +27,13 @@ my-data-projects/
 │   ├── processed/      # Cleaned and transformed data
 │   └── external/       # Data from external sources
 ├── notebooks/          # Jupyter notebooks for exploration
+├── scripts/            # Utility scripts (e.g., data download)
 ├── src/                # Source code for reusable modules
 ├── outputs/
 │   ├── figures/        # Generated plots and visualizations
 │   └── reports/        # Generated reports and analysis
 ├── requirements.txt    # Python dependencies
+├── KAGGLE_SETUP.md    # Kaggle API setup instructions
 └── README.md
 ```
 
@@ -66,6 +84,7 @@ Then open `notebooks/01_getting_started.ipynb` to see examples and start your an
 - **scikit-learn** - Machine learning
 - **scipy** - Scientific computing
 - **plotly** - Interactive visualizations
+- **kaggle** - Download datasets from Kaggle
 
 ## Getting Started
 
